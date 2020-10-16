@@ -1,4 +1,4 @@
-## Einrichtung AWS Cloud Schulungsumgebung //
+## Einrichtung AWS Cloud Schulungsumgebung 
 
 1 Einrichten AWS-Cli
   Installation:   apt install awscli
