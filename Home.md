@@ -8,10 +8,10 @@ Alle beschriebenen Schritte mit dem user, der für ansible verwendet werden soll
    *   mkdir .aws
    *   cd .aws
    *   vi credentials              
-   * 	[default]
+   * 	`[default]`
    *   	`aws_access_key_id=<access key id>`*
    *    `aws_secret_access_key=<access key secret>`
-1. * 	vi config
-1. * 	[default]
-1. * 	region = eu-central-1
-1. * 	output = yaml
+   *   vi config
+   * 	`[default]`
+   * 	`region = eu-central-1`
+   * 	`output = yaml`
