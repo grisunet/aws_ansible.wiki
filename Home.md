@@ -2,7 +2,7 @@
 
 Alle beschriebenen Schritte mit dem user, der für ansible verwendet werden soll, ausführen. 
 
-1. * Einrichten AWS-Cli
+1.   Einrichten AWS-Cli
    *   Installation:   apt install awscli
 2. * Konfiguration AWS-Cli
    *   mkdir .aws
