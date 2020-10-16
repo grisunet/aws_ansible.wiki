@@ -9,8 +9,8 @@ Alle beschriebenen Schritte mit dem user, der für ansible verwendet werden soll
    *   cd .aws
    *   vi credentials              
    * 	[default]
-   *     	aws_access_key_id=<access key id>
-   ** 	        aws_secret_access_key=<access key secret>
+   *   	`aws_access_key_id=<access key id>`
+   *     `aws_secret_access_key=<access key secret>`
 1. * 	vi config
 1. * 	[default]
 1. * 	aws_access_key_id=AKIAQ7UHPABNBCQX4YTG
