@@ -1,4 +1,4 @@
-## Einrichtung AWS Cloud Schulungsumgebung
+## Einrichtung AWS Cloud
 
 Alle beschriebenen Schritte mit dem user, der für ansible verwendet werden soll, ausführen. 
 
